@@ -46,7 +46,10 @@
 
   function currentLang(cfg) {
     const fromUrl = new URLSearchParams(root.location.search).get("lang");
-    if (LS.LANGS.includes(fromUrl)) return fromUrl;
+    if (LS.LANGS.includes(fromUrl)) {
+      LS.storage.set("lang", fromUrl); // remember it for the other pages
+      return fromUrl;
+    }
     const saved = LS.storage.get("lang", null);
     if (LS.LANGS.includes(saved)) return saved;
     if (LS.LANGS.includes(cfg.site.language)) return cfg.site.language;
