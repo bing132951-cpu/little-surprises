@@ -1,0 +1,150 @@
+.title {
+  text-align: center;
+  font-size: 24px;
+  margin: 12px 0 20px;
+}
+.label {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+.moods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 8px;
+}
+.mood {
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  border-radius: 10px;
+  padding: 12px 6px;
+  font-size: 14px;
+}
+.mood .emoji {
+  display: block;
+  font-size: 26px;
+  margin-bottom: 2px;
+}
+.mood[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+#stage {
+  margin-top: 22px;
+  min-height: 40px;
+}
+.film {
+  background: var(--paper);
+  color: #222;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: 1fr 64px;
+  overflow: hidden;
+  box-shadow: 0 1px 0 var(--line);
+  animation: pop 0.35s ease-out;
+}
+@keyframes pop {
+  from {
+    transform: scale(0.96);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .film {
+    animation: none;
+  }
+}
+.film .main {
+  padding: 16px 18px;
+}
+.film .kicker {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: #b8342a;
+  margin: 0 0 6px;
+}
+.film h3 {
+  margin: 0;
+  font-size: 22px;
+}
+.film .meta {
+  font-size: 13px;
+  color: #777;
+  margin: 2px 0 8px;
+}
+.film .note {
+  margin: 0;
+  font-size: 14px;
+}
+.film .stub {
+  border-left: 2px dashed #ccc;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  background: #faf6ef;
+}
+.row-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+.stars button {
+  border: 0;
+  background: transparent;
+  font-size: 30px;
+  line-height: 1;
+  color: var(--accent);
+  padding: 4px;
+}
+.empty {
+  color: var(--muted);
+  text-align: center;
+}
+.log {
+  margin-top: 28px;
+}
+.log-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.linkbtn {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: underline;
+}
+.log ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.log li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+  font-size: 14px;
+}
+.log li span:last-child {
+  color: var(--accent);
+  white-space: nowrap;
+}
+.rate-label {
+  text-align: center;
+  margin-top: 14px;
+}

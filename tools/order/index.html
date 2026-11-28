@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Order</title>
+    <link rel="stylesheet" href="../../core/theme.css" />
+    <link rel="stylesheet" href="order.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="topbar">
+        <a href="../../index.html" id="home">←</a>
+        <div id="ls-lang"></div>
+      </div>
+      <header class="shop">
+        <div class="noren" id="shopName"></div>
+        <p class="subtitle" id="tagline"></p>
+        <div class="stamp" id="stamp" hidden></div>
+        <p class="hours" id="hours"></p>
+      </header>
+
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <p class="tabnote" id="tabnote"></p>
+      <div id="menu"></div>
+
+      <section class="field">
+        <h2 class="label" id="whenLabel">When do you want it?</h2>
+        <div class="chips" id="when"></div>
+      </section>
+      <section class="field">
+        <label class="label" for="memo" id="memoLabel"></label>
+        <textarea id="memo" maxlength="200"></textarea>
+      </section>
+
+      <section class="history" id="history" hidden>
+        <h2 class="label" id="historyLabel">Past orders</h2>
+        <ul id="historyList"></ul>
+      </section>
+      <p class="privacy" id="ls-privacy"></p>
+    </div>
+
+    <div class="bar"><button class="btn" id="submit" type="button" disabled>Nothing ordered yet</button></div>
+
+    <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="ticketTitle">
+      <div class="overlay-inner">
+        <div class="ticket" id="ticket"></div>
+        <div class="actions">
+          <button class="btn" id="copy" type="button">Copy receipt</button>
+          <button class="btn ghost" id="close" type="button">Back to menu</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="../../config.js"></script>
+    <script src="../../core/util.js"></script>
+    <script src="../../core/i18n.js"></script>
+    <script src="../../core/app.js"></script>
+    <script src="order.js"></script>
+  </body>
+</html>

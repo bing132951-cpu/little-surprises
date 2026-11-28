@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Movie picker</title>
+    <link rel="stylesheet" href="../../core/theme.css" />
+    <link rel="stylesheet" href="movie.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="topbar">
+        <a href="../../index.html" id="home">←</a>
+        <div id="ls-lang"></div>
+      </div>
+      <h1 class="title" id="title">Movie picker</h1>
+      <h2 class="label" id="moodLabel">Tonight's mood?</h2>
+      <div class="moods" id="moods"></div>
+
+      <div id="stage" aria-live="polite"></div>
+
+      <section class="log" id="log" hidden>
+        <div class="log-head">
+          <h2 class="label" id="logLabel">Watched</h2>
+          <button type="button" class="linkbtn" id="reset">Clear history</button>
+        </div>
+        <ul id="logList"></ul>
+      </section>
+      <p class="privacy" id="ls-privacy"></p>
+    </div>
+
+    <script src="../../config.js"></script>
+    <script src="../../core/util.js"></script>
+    <script src="../../core/i18n.js"></script>
+    <script src="../../core/app.js"></script>
+    <script src="movie.js"></script>
+  </body>
+</html>
